@@ -2,6 +2,8 @@
 
 A 3D model of the nazar (evil eye) amulet built with Three.js, designed as a gemstone composed of nested glass-like go stones (biconvex lens shapes).
 
+**[Live Preview](https://ghosthack.github.io/nazar-amulet-3d/)**
+
 ## Design
 
 The amulet is constructed from concentric go-piece shaped bodies — each a biconvex lens generated via `LatheGeometry` — stacked from outside in:
